@@ -52,10 +52,11 @@ System Screenshots
 1. Student Registration Form (index.html)
 <img width="1869" height="1174" alt="index html" src="https://github.com/user-attachments/assets/8bba9f66-4cc6-428a-9114-bc75db64e8bd" />
 
-3. Successful Profile Submission (profile.jsp)
-[![Profile Submission](screenshots/profile.png)](screenshots/profile.png)
+2. Successful Profile Submission (profile.jsp)
+<img width="726" height="542" alt="profile jsp" src="https://github.com/user-attachments/assets/4fb1a7f9-3cce-4c98-988f-188614f1b649" />
 
-4. View All Student Profiles (ViewServlet.java)
-[![Student Profile List](screenshots/viewProfiles.png)](screenshots/viewProfiles.png)
+3. View All Student Profiles (ViewServlet.java)
+<img width="1626" height="576" alt="image" src="https://github.com/user-attachments/assets/796435f5-bfce-459c-a6b4-9be2660c054a" />
+
 
 
