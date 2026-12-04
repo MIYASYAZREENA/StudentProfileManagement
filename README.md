@@ -3,8 +3,8 @@
 
 Student Information
 - Name: Miya Syazreena Izniey binti Dua
-- *Student ID: 2025516653
-- *Course: CSC584
+- Student ID: 2025516653
+- Course: CSC584
 
 Project Description
 The Student Profile Management System is a web-based application developed using HTML, Java Servlet, JSP, JavaBean, JDBC and Apache Derby Database.
@@ -29,9 +29,9 @@ Implemented Features
 5. Database Integration
 
 Database Information
-- **Database Name:** StudentProfilesDB
-- **Table Name:** PROFILE
-- **Primary Key:** STUDENTID
+- Database Name: StudentProfilesDB
+- Table Name: PROFILE
+- Primary Key: STUDENTID
 
 Project Structure
 - `ProfileBean.java`
