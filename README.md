@@ -50,12 +50,12 @@ Project Structure
 System Screenshots
 
 1. Student Registration Form (index.html)
-[![Student Registration Form](screenshots/index.png)](screenshots/index.png)
+<img width="1869" height="1174" alt="index html" src="https://github.com/user-attachments/assets/8bba9f66-4cc6-428a-9114-bc75db64e8bd" />
 
-2. Successful Profile Submission (profile.jsp)
+3. Successful Profile Submission (profile.jsp)
 [![Profile Submission](screenshots/profile.png)](screenshots/profile.png)
 
-3. View All Student Profiles (ViewServlet.java)
+4. View All Student Profiles (ViewServlet.java)
 [![Student Profile List](screenshots/viewProfiles.png)](screenshots/viewProfiles.png)
 
 
