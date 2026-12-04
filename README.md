@@ -47,6 +47,15 @@ Project Structure
 - `style.css`
 - `database.sql`
 
-Screenshots
-Screenshots of the system will be included in this section.
+System Screenshots
+
+1. Student Registration Form (index.html)
+[Student Registration Form](screenshots/index.png)](screenshots/index.png)
+
+2. Successful Profile Submission (profile.jsp)
+[Profile Submission](screenshots/profile.png)](screenshots/profile.png)
+
+4. View All Student Profiles (ViewServlet.java)
+[Student Profile List](screenshots/viewProfiles.png)](screenshots/viewProfiles.png)
+
 
